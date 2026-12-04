@@ -1,0 +1,7 @@
+# Archivos meteorológicos y resultados de gran tamaño
+CALMET/CALMET.DAT
+CALMET/CALMET02.DAT
+CALMET/UNIDO02.M3D
+
+# Ejecutable CALPUFF de gran tamaño
+CALPUFF/calpuff.exe
